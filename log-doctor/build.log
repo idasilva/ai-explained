@@ -1,0 +1,8 @@
+2026-11-25 10:00:01 INFO  Starting pipeline: exchange-integration
+2026-11-25 10:00:05 INFO  Cloning repository...
+2026-11-25 10:00:12 INFO  Installing dependencies from requirements.txt
+2026-11-25 10:00:40 INFO  Running tests: python -m pytest
+2026-11-25 10:01:02 ERROR pymongo.errors.ServerSelectionTimeoutError: localhost:27017: [Errno 111] Connection refused
+2026-11-25 10:01:02 ERROR tests/test_flights.py::test_create_and_list_flight FAILED
+2026-11-25 10:01:03 INFO  1 failed, 1 passed in 22.4s
+2026-11-25 10:01:03 ERROR Step "test" failed with exit code 1
